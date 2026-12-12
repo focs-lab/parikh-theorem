@@ -11,6 +11,8 @@ semilinear sets. It also proves that every semilinear set is the Parikh image of
 a regular language, and provides a compiler that computes a finite semilinear
 representation from a grammar, with correctness and size bounds proved in Lean.
 
+A port of the formalization and certified compiler is available in [Lean Pool](https://github.com/LeanPool/lean-pool/tree/main/LeanPool/Parikh). The [import PR](https://github.com/LeanPool/lean-pool/pull/653) describes the changes made to avoid redundant search.
+
 ## Try the compiler
 
 Follow the [build instructions](docs/BUILD.md) to install Lean and fetch Mathlib.
